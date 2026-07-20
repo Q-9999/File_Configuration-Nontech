@@ -1,0 +1,23 @@
+[HỆ THỐNG PHÁT HIỆN - 19/07/2026 20:07:38] (Đổi quyền qua CLI, ngoài tool)
+- Old permission: 0 - ----------
+- New permission: 777 - -rwxrwxrwx
+- Owner: de210262
+- Group: mkt_262
+- Location: /home/de210262/Project_OSG/Test2.sh
+--------------------------------------------------
+[HỆ THỐNG PHÁT HIỆN - 19/07/2026 20:07:49] (Thay đổi NỘI DUNG file)
+- Location: /home/de210262/Project_OSG/Test1.sh
+--------------------------------------------------
+[HỆ THỐNG PHÁT HIỆN - 19/07/2026 20:08:01] (Đổi quyền qua CLI, ngoài tool)
+- Old permission: 0 - ----------
+- New permission: 777 - -rwxrwxrwx
+- Owner: de210262
+- Group: mkt_262
+- Location: /home/de210262/Project_OSG/Test1.sh
+--------------------------------------------------
+[PHÁT HIỆN XÓA QUA CLI - 19/07/2026 20:08:51]
+- Permission trước khi xóa: 644 - -rw-r--r--
+- Owner/Group: de210262:mkt_262
+- Location: /home/de210262/Project_OSG/Final_1.zip
+- Có bản Backup phù hợp: Không
+--------------------------------------------------
