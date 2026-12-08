@@ -1,4 +1,4 @@
-# OSG203 File Configuration
+File Configuration
 
 A Bash-based Linux file management and security utility with a terminal UI built using `whiptail`. It provides permission inspection and editing, security scanning, backup and restore operations, and optional real-time auditing of filesystem changes.
 
